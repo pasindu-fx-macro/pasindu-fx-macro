@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👋 Hi, I'm Pasindu Perera
+**Global Macro & FX Research | Quant-FX Modeling | Central Bank NLP | Data Science**
 
-<!--
-**pasindu-fx-macro/pasindu-fx-macro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I analyze how central bank policy, macroeconomic cycles, and sentiment shape FX markets and gold.  
+My work includes:
 
-Here are some ideas to get you started:
+✅ NLP on FED, ECB, BoE, SNB, BoC statements  
+✅ FX sentiment modeling  
+✅ Macro dashboards (yield curves, CPI trends, interest rates)  
+✅ Machine learning for currency forecasting  
+✅ Quantitative research and backtesting  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Current Focus  
+🚀 Building a Central Bank Sentiment Analysis Framework  
+📊 Creating macro dashboards for FX and commodities  
+🧠 Studying quantitative models for financial markets  
+
+### 🛠 Tech Stack  
+- Python (pandas, numpy, scikit-learn, transformers)  
+- NLP (FinBERT, VADER)  
+- Streamlit / Jupyter  
+- Git & GitHub
+
+### 🧩 Additional Technical Skills
+- SQL (PostgreSQL, MySQL)
+- C Programming (Data structures & performance-focused programming)
+- Power BI (Dashboards, DAX, data modelling)
+- Excel (Pivot tables, PowerQuery, data analysis)
+
+### 📫 Connect  
+LinkedIn: (https://www.linkedin.com/in/pasindu-perera-156871344/)
